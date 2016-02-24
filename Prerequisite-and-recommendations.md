@@ -9,7 +9,7 @@ At least, check out the HiPay Wallet cash-out integration for Mirakl and make su
 
 ## System
 - You must have at least PHP 5.3.9. The library has dependencies that need at least this version of PHP.
-- You should have and use Composer. It is the best way to install the library or the integration.
+- You should have and use Composer. It is the best way to install the library.
 
 ## HiPay
 - Some operations require HiPay's assistance: please contact HiPay's Business IT Services for technical support on the [HiPay Support Center][hipay-help].
