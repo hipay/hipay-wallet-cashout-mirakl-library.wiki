@@ -15,10 +15,12 @@ As stated in the previous section, this library needs to be integrated. In most 
 This library is an implementation of both the HiPay and the Mirakl APIs. It allows you to retrieve payment operations from Mirakl, to transfer funds and to perform withdrawals to bank accounts by using the HiPay Wallet API. In other words, this library allows you to perform withdrawals corresponding to Mirakl's payment operations by leveraging the HiPay Wallet payment solution.
 
 ## Table of contents
-1. [[Disclaimer]]
-2. [[Prerequisite and recommendations]]
-3. [[Installation]]
-4. [[Usage]]
-5. [[Parameters]]
+1. [[Home]]
+2. [[Disclaimer]]
+3. [[Prerequisite and recommendations]]
+4. [[Installation]]
+5. [[Usage]]
+6. [[Tests]]
+7. [[Appendix]]
 
 [repo-integration]: https://github.com/hipay/hipay-wallet-cashout-mirakl-integration
