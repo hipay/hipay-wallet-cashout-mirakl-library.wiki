@@ -4,4 +4,5 @@
 - [[Installation]]
 - [[Usage]]
 - [[Tests]]
+- [[Versioning]]
 - [[Appendix]]

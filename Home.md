@@ -21,6 +21,7 @@ This library is an implementation of both the HiPay and the Mirakl APIs. It allo
 4. [[Installation]]
 5. [[Usage]]
 6. [[Tests]]
-7. [[Appendix]]
+7. [[Versioning]]
+8. [[Appendix]]
 
 [repo-integration]: https://github.com/hipay/hipay-wallet-cashout-mirakl-integration
