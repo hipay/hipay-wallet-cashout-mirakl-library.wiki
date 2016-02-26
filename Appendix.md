@@ -22,4 +22,4 @@ Comprehensive list of the interfaces to implement to use the library:
 | `Vendor\Model\VendorInterface`               | All                                  | Represents an entity to send or receive money                                                |
 | `Vendor\Model\ManagerInterface`              | All                                  | Manages vendor entities                                                                      |
 | `Cashout\Model\Operation\OperationInterface` | `CashoutInitializer`, `CashoutProcessor` | Represents a transfer from the technical account and a withdrawal to the vendor bank account |
-| `Cashout\Model\Operation\ManagerInterface`   | `CashoutInitializer`, `CashoutProcessor` | Manages the operation entities                                                               |librarr
+| `Cashout\Model\Operation\ManagerInterface`   | `CashoutInitializer`, `CashoutProcessor` | Manages the operation entities                                                               |
