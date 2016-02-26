@@ -30,7 +30,7 @@ The `OperationInterface` represents an operation to be executed (transfer and wi
 |`withdrawnAmount`|The actual withdrawn amount. Will be completed after the Withdrawal has been successful
 |`transferId`|Transfer ID that will be completed after the transfer step of the operation has been successful. Should be unique.
 |`status`|Current status of the operation.
-|`amount`|Amount transferred from and withdrawn of the technical account.
+|`amount`|Amount transferred from the technical account and withdrawn.
 |`updatedAt`|Time of the last update
 
 After creation, properties should not change (except for Status and UpdatedAt). Therefore, even though the setters must be implemented, you should not use these in your code. As they are interfaces, do not hesitate to implement them into existing entity classes.
@@ -67,7 +67,7 @@ These interfaces must be implemented to create the instance of the classes which
 
 ### Model interfaces
 
-There is only one interface in this category. The `TransactionValidator` is used to validate the transaction before computing it in an operation to be recorded. The sole method to implement, `isValid`, should do the validation (returning `true` if it passes).
+There is only one interface in this category. The `TransactionValidator` is used to validate the transaction before computing it in an operation to be saved. The sole method to implement, `isValid`, should do the validation (returning `true` if it passes).
 
 ## Event
 
