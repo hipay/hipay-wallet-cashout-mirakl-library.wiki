@@ -11,16 +11,17 @@ These interfaces represent entities used in the code.
 #### VendorInterface
 The `VendorInterface` represents a vendor or an operator. More generally speaking,                  the `VendorInterface` represents an entity which will either send or receive money through HiPay. The six methods it imposes for implementation, paired with two getters and setters, indicate the three properties the concrete class should have:
 
-|Property Name|Description|
+|Property name|Description|
 |-------------|-----------|
 |`miraklId`|The shop identifier present in the view of the Mirakl shop.|
-|`hipayId`|The id of the HiPay wallet account.|
-|`email`|E-mail used to create the HiPay Wallet account. The email used is from the Contact information section of the shop parameters as it is the only one available.|
+|`hipayId`|The ID of the HiPay Wallet account.|
+|`email`|Email used to create the HiPay Wallet account. The email used is from the Contact information section of the shop parameters as it is the only one available.|
 
 All of these should be unique within the storage of your choice.
 
 #### OperationInterface
-The `OperationInterface` represents an operation to be executed (transfer and withdrawal) and its current state. Likewise, the methods indicate the properties the concrete class should have: 
+The `OperationInterface` represents an operation to be executed (transfer and withdrawal) and its current state. Likewise, the methods indicate the properties the concrete class should have: 
+
 |Property name|Description
 |-------------|-----------|
 |`miraklId`|The shop identifier present in the view of the Mirakl shop.
@@ -35,10 +36,10 @@ The `OperationInterface` represents an operation to be executed (transfer and wi
 After creation, properties should not change (except for Status and UpdatedAt). Therefore, even though the setters must be implemented, you should not use these in your code. As they are interfaces, do not hesitate to implement them into existing entity classes.
 
 ### Entity manager interfaces
-The concrete implementation of these interfaces will be used to create, find (read) and update the entities they are related to. There are one for each of the entities.
+The concrete implementation of these interfaces will be used to create, find (read) and update the entities they are related to. There is one for each entity.
 
 #### Vendor/ManagerInterface
-The ManagerInterface under the vendor namespace is related to the vendor entity. Below some explanation for the methods implementation :
+The ManagerInterface under the vendor namespace is related to the vendor entity. See below some explanations for the methods implementation:
 
 | Method name | Implementation advice |
 | --- | --- |
@@ -46,8 +47,8 @@ The ManagerInterface under the vendor namespace is related to the vendor entity.
 | `update` | This method should update the vendor for another payment cycle than its creation one.  It must not save the vendor in the storage. |
 | `save` | This method should be used to save one vendor in the storage. |
 | `saveAll` | This method should be used to save an array of vendors. When receiving a batch of vendors, it may include new vendors and already saved ones. |
-| `findBy*` | This method should be used to find a vendor (and only one, as all mandatory vendor properties are unique) by the property provided in the method name. Should return null if nothing is found. |
-| `isValid` | This method should be used to implement custom validation before save. |
+| `findBy*` | This method should be used to find a vendor (and only one, as all mandatory vendor properties are unique) by the property provided in the method name. Returns null if nothing is found. |
+| `isValid` | This method should be used to implement custom validation before saving. |
 
 #### Operation/ManagerInterface
 Likewise, the `ManagerInterface` below the Cashout/Operation will handle operations. The `create`, `save`, `saveAll` and `isValid` methods are the same as previously, applied to operations.
@@ -70,7 +71,7 @@ There is only one interface in this category. The `TransactionValidator` is used
 
 ## Event
 
-You can easily interact with the processor execution flow thanks to the event system used throughout the process method. Based on the Symfony component Event Dispatcher, you can customize the behavior of the program when an event is dispatched.  The `AbstractProcessor` class expose two method `addListener` and `addSubscriber`. These two methods reflect the ones from the `EventDispatcherInterface`. This system avoid to have to create a new class inheriting the previous one.
+You can easily interact with the processor execution flow thanks to the event system used throughout the process method. Based on the Symfony component Event Dispatcher, you can customize the behavior of the program when an event is dispatched.  The `AbstractProcessor` class exposes two methods, `addListener` and `addSubscriber`. These two methods reflect the ones from the `EventDispatcherInterface`. This system avoids to have to create a new class inheriting the previous one.
 
 For more information, please refer to [this component documentation](http://symfony.com/doc/current/components/event_dispatcher/).
 
