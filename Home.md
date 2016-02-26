@@ -17,7 +17,7 @@ This library is an implementation of both the HiPay and the Mirakl APIs. It allo
 ## Table of contents
 1. [[Home]]
 2. [[Disclaimer]]
-3. [[Prerequisite and recommendations]]
+3. [[Prerequisites and recommendations]]
 4. [[Installation]]
 5. [[Usage]]
 6. [[Tests]]
