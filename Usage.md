@@ -67,7 +67,7 @@ These interfaces must be implemented to create the instance of the classes which
 
 ### Model interfaces
 
-There is only one interface in this category. The `TransactionValidator` is used to validate the transaction before computing it in an operation to be recorded. The sole method to implement, `isValid`, should do the validation (returning true if it passes).
+There is only one interface in this category. The `TransactionValidator` is used to validate the transaction before computing it in an operation to be recorded. The sole method to implement, `isValid`, should do the validation (returning `true` if it passes).
 
 ## Event
 
