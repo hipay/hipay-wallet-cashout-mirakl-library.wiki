@@ -2,7 +2,7 @@ Do not hesitate to run the unit tests to ensure that everything is running smoot
 
     $ composer install --dev
 
-To run the test, go to the `tests` directory and run the following command:
+To run the tests, go to the `tests` directory and run the following command:
 
     $ phpunit
 
