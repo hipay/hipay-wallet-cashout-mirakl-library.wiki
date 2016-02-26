@@ -1,16 +1,16 @@
-# Annex
+# Appendix
 
 All operation statuses are constants from the class Cashout/Model/Operation/Status.
 
 | Name               | Value | Description                                    |
 |--------------------|-------|------------------------------------------------|
-| `CREATED`            | 1     | The operation was created                      |
+| `CREATED`            | 1     | The operation has been created                      |
 | `TRANSFER_SUCCESS`   | 3     | The transfer has been executed with success    |
 | `TRANSFER_FAILED`    | -9    | The transfer has been executed and failed      |
 | `WITHDRAW_REQUESTED` | 5     | The withdrawal has been requested with success |
 | `WITHDRAW_SUCCESS`   | 6     | The withdrawal has been executed with success  |
 | `WITHDRAW_FAILED`    | -7    | The withdrawal has been executed and failed    |
-| `WITHDRAW_CANCELED`  | -8    | The withdrawal has been cancelled              |
+| `WITHDRAW_CANCELED`  | -8    | The withdrawal has been canceled              |
 
 Comprehensive list of the interfaces to implement to use the library:
 
