@@ -1,8 +1,8 @@
-Do not hesitate to run the unit tests to ensure that everything is running smoothly. Before running the tests ensure that all dependencies are met. To do so run the following command:
+Do not hesitate to run the unit tests to ensure that everything is running smoothly. Before running the tests, ensure that all dependencies are met. To do so, run the following command:
 
     $ composer install --dev
 
-To run the test got to the `tests` directory and run :
+To run the test, go to the `tests` directory and run the following command:
 
     $ phpunit
 
