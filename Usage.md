@@ -13,8 +13,8 @@ The `VendorInterface` represents a vendor or an operator. More generally speakin
 
 |Property name|Description|
 |-------------|-----------|
-|`miraklId`|The shop identifier present in the view of the Mirakl shop.|
-|`hipayId`|The ID of the HiPay Wallet account.|
+|`miraklId`|Shop identifier present in the view of the Mirakl shop|
+|`hipayId`|ID of the HiPay Wallet account|
 |`email`|Email used to create the HiPay Wallet account. The email used is from the Contact information section of the shop parameters as it is the only one available.|
 
 All of these should be unique within the storage of your choice.
@@ -24,11 +24,11 @@ The `OperationInterface` represents an operation to be executed (transfer and wi
 
 |Property name|Description
 |-------------|-----------|
-|`miraklId`|The shop identifier present in the view of the Mirakl shop.
-|`hipayId`|The ID of the HiPay Wallet account.
-|`withdrawId`|Withdrawal ID that will be completed after the withdrawal step of the operation has been successful. Should be unique.
-|`withdrawnAmount`|The actual withdrawn amount. Will be completed after the Withdrawal has been successful
-|`transferId`|Transfer ID that will be completed after the transfer step of the operation has been successful. Should be unique.
+|`miraklId`|Shop identifier present in the view of the Mirakl shop
+|`hipayId`|ID of the HiPay Wallet account
+|`withdrawId`|Withdrawal ID that will be completed after the withdrawal of the operation has been successful. Should be unique.
+|`withdrawnAmount`|Actual withdrawn amount. Will be completed after the withdrawal has been successful.
+|`transferId`|Transfer ID that will be completed after the transfer of the operation has been successful. Should be unique.
 |`status`|Current status of the operation.
 |`amount`|Amount transferred from the technical account and withdrawn.
 |`updatedAt`|Time of the last update
