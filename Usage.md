@@ -97,7 +97,7 @@ For more information, please refer to [this component documentation](http://symf
 | `before.transfer` | `OperationEvent` | Before the call to HiPay to transfer the amount from the technical account to the vendor/operator account |
 | `after.transfer` | `OperationEvent` | After the successful call to HiPay to transfer the amount from the technical account to the vendor/operator account. The transferId will be set on the event object. |
 | `before.withdraw` | `OperationEvent` | Before the call to HiPay to withdraw the amount from the HiPay Wallet account to the actual bank account |
-| `after.withdraw` | `OperationEvent` | After the call to HiPay to withdraw the amount from the HiPay Wallet account to the actual bank account.The withdrawId will be set on the event object. |                                                                                                                
+| `after.withdraw` | `OperationEvent` | After the successful call to HiPay to withdraw the amount from the HiPay Wallet account to the actual bank account. The withdrawId will be set on the event object. |                                                                                                                
 
 ### Exception
 
