@@ -39,7 +39,7 @@ After creation, properties should not change (except for Status and UpdatedAt). 
 The concrete implementation of these interfaces will be used to create, find (read) and update the entities they are related to. There is one for each entity.
 
 #### Vendor/ManagerInterface
-The ManagerInterface under the vendor namespace is related to the vendor entity. See below some explanations for the methods implementation:
+The `ManagerInterface`under the vendor namespace is related to the vendor entity. See below some explanations for the methods implementation:
 
 | Method name | Implementation advice |
 | --- | --- |
