@@ -51,7 +51,8 @@ The `ManagerInterface` under the vendor namespace is related to the vendor entit
 | `isValid` | This method should be used to implement custom validation before saving. |
 
 #### Operation/ManagerInterface
-Likewise, the `ManagerInterface` below the Cashout/Operation will handle operations. The `create`, `save`, `saveAll` and `isValid` methods are the same as previously, applied to operations.
+Likewise, the `ManagerInterface` below the Cashout/Operation will handle operations. 
+The `create`, `save`, `saveAll` and `isValid` methods are the same as previously, applied to operations.
 
 |Method name|Implementation advice|
 |-----------|---------------------|
@@ -61,7 +62,7 @@ Likewise, the `ManagerInterface` below the Cashout/Operation will handle operati
 | `findByStatus` | This method should return all the operations in the given status. |
 | `findByStatusAndBeforeUpdatedAt` | This method should return all the operations in the given status with the updatedAt property on or before the given date. |
 
-### Configuration Interfaces
+### Configuration interfaces
 
 These interfaces must be implemented to create the instance of the classes which communicate with an external system (HiPay, Mirakl and FTP). There are only getters. However, all must be implemented. They correspond to the parameters needed to instantiate these classes.
 
