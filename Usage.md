@@ -141,8 +141,8 @@ However, there is a default behavior for the withdrawal notification. It sets th
 | --- | --- | --- |
 | `bankInfos.validation.notification.success` | `BankInfoNotification` | Sent when operation is `bank_info_validation` and its status is `OK` |
 | `bankInfos.validation.notification.failure` | `BankInfoNotification` | Sent when operation is `bank_info_validation` and its status is `NOK` |
-| `identification.notification.success` | `IdentificationNotification` | Sent when operation is identification and its status is `OK` |
-| `identification.notification.failure` | `IdentificationNotification` | Sent when operation is identification and its status is `NOK` |
+| `identification.notification.success` | `IdentificationNotification` | Sent when operation is `identification` and its status is `OK` |
+| `identification.notification.failure` | `IdentificationNotification` | Sent when operation is `identification` and its status is `NOK` |
 | `other.notification.success` | `OtherNotification` | Sent when operation is `other_transaction` and its status is `OK` |
 | `other.notification.failure` | `OtherNotification` | Sent when operation is `other_transaction` and its status is `NOK` |
 | `withdraw.notification.success` | `WithdrawNotification` | Sent when operation is `withdraw_validation` and its status is `OK` |
