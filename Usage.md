@@ -29,8 +29,8 @@ The `OperationInterface` represents an operation to be executed (transfer and wi
 |`withdrawId`|Withdrawal ID that will be completed after the withdrawal of the operation has been successful. Should be unique.
 |`withdrawnAmount`|Actual withdrawn amount. Will be completed after the withdrawal has been successful.
 |`transferId`|Transfer ID that will be completed after the transfer of the operation has been successful. Should be unique.
-|`status`|Current status of the operation.
-|`amount`|Amount transferred from the technical account and withdrawn.
+|`status`|Current status of the operation
+|`amount`|Amount transferred from the technical account and withdrawn
 |`updatedAt`|Time of the last update
 
 After creation, properties should not change (except for Status and UpdatedAt). Therefore, even though the setters must be implemented, you should not use these in your code. As they are interfaces, do not hesitate to implement them into existing entity classes.
