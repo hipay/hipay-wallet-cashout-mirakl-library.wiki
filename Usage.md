@@ -62,7 +62,7 @@ Likewise, the `ManagerInterface` below the Cashout/Operation will handle operati
 
 ### Configuration Interfaces
 
-These interfaces must be implemented to create the instance of the classes which communicate with an external system (HiPay, Mirakl and FTP). There are only getters. However, all must be implemented. They correspond to the parameters needed to instantiate these classes.
+These interfaces must be implemented to create the instance of the classes which communicate with an external system (HiPay and Mirakl). There are only getters. However, all must be implemented. They correspond to the parameters needed to instantiate these classes.
 
 ### Model interfaces
 
@@ -109,7 +109,6 @@ It is nothing but a wrapper object to contain the exception.
 |-----------------------------------|-------------------------------------|
 |  `operation.already.created`      |`AlreadyCreatedOperationException`   |
 |  `bankAccount.creation.failed`    |`BankAccountCreationFailedException` |
-|  `ftp.upload.failed`              |`FTPUploadFailed`                    |
 |  `invalid.bankInfo`               |`InvalidBankInfoException`           |
 |  `invalid.operation`              |`InvalidOperationException`          |
 |  `invalid.vendor`                 |`InvalidVendorException`             |

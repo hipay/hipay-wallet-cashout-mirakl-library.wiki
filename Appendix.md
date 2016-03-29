@@ -18,7 +18,6 @@ Comprehensive list of the interfaces to implement to use the library:
 |--------------------------------------------|--------------------------------------|----------------------------------------------------------------------------------------------|
 | `Api\HiPay\ConfigurationInterface`           | All                                  | Represents the data for a HiPay connection                                                   |
 | `Api\Mirakl\ConfigurationInterface`          | All                                  | Represents the data for a Mirakl connection                                                  |
-| `Service\Ftp\ConfigurationInterface`         | `VendorProcessor`                      | Represents the data for a FTP connection                                                     |
 | `Vendor\Model\VendorInterface`               | All                                  | Represents an entity to send or receive money                                                |
 | `Vendor\Model\ManagerInterface`              | All                                  | Manages vendor entities                                                                      |
 | `Cashout\Model\Operation\OperationInterface` | `CashoutInitializer`, `CashoutProcessor` | Represents a transfer from the technical account and a withdrawal to the vendor bank account |
