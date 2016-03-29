@@ -2,7 +2,7 @@
 
 The **HiPay Wallet cash-out library for Mirakl** intends to facilitate cash-out operations between HiPay and the Mirakl marketplace solution.
 
-Keep in mind that **unless you have specific needs, do not integrate this library but install the [standalone turnkey integration][repo-integration] instead**.
+Keep in mind that **unless you have specific needs, do not integrate this library, but install the [standalone turnkey integration][repo-integration] instead**.
 At least, check out the HiPay Wallet cash-out integration for Mirakl and make sure it doesn't fit your needs before integrating this library.
 
 # Prerequisites and recommendations
@@ -25,7 +25,7 @@ At least, check out the HiPay Wallet cash-out integration for Mirakl and make su
 - Should the API version be higher, as long as the concerned API being called remains backwards compatible, there won't be any problem.
 
 # Next step
-When you're done with this part, go to the next section: [[Installation]]
+When you're done with this part, go to the next section: [[Installation]].
 
 [repo-integration]: https://github.com/hipay/hipay-wallet-cashout-mirakl-integration
 
