@@ -1,8 +1,0 @@
-- [[Home]]
-- [[Disclaimer]]
-- [[Prerequisites and recommendations]]
-- [[Installation]]
-- [[Usage]]
-- [[Tests]]
-- [[Versioning]]
-- [[Appendix]]
